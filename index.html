@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+
+<body>
+    <div class="container">
+    <aside class="sidebar"><!-- aside (sidebar) para criar o painel lateral-->
+
+        <ul>
+        <h1><img class= "sidebarLogo" src="img/shield (3).png" alt=""> <strong>ERP Sim.</strong></h1>
+        </ul>
+
+        <nav>
+            <ul>
+                <li class="active"> <img class="img" src="img/layout-dashboard.png" alt="">Dashboard</li><!-- Active para deixar com efeito de selecionado -->
+                <li class="active"> <img class="img" src="img/dollar-sign.png" alt=""> Financeiro</li>
+                <li class="active"> <img class="img" src="img/package.png" alt="">Estoque</li>
+            </ul>
+        </nav>
+
+        <div>
+        <li class="logout"> <img class="img" src="img/log-out.png" alt="">Sair</li>
+        </div>
+
+        <div class="bottom">
+            <li class="user"> <img class="imgUser" src="img/user.png" alt=""><small>Usuário Logado</small></li><!-- Active para deixar com efeito de selecionado -->
+            <li class="usuario"><strong>Usuário Mock</strong></li>
+        </aside>
+
+            <main class="main">
+                <h1>Dashboard: Visão Geral</h1>
+
+                <div class="cards">
+                    <div class="cardSaldo">
+                        <p>Saldo Líquido</p>
+                        <h2>R$ 4.499,97</h2>
+                        <small>Receitas - Despesas</small> <!-- Small para texto menor -->
+                    </div>
+
+                    <div class="cardReceitas">
+                        <p>Receitas Totais</p>
+                        <h2>R$ 9.199,97</h2>
+                        <small>Entradas financeiras</small>
+                    </div>
+                    <div class="cardDespesas">
+                        <p>Despesas Totais</p>
+                        <h2>R$ 4.700,00</h2>
+                        <small>Saídas financeiras</small>
+                    </div>
+                </div>
+
+                <div class="estoque">
+                    <h3>Estatísticas de Estoque</h3>
+                    <ul>
+                        <li> <span class="azul">2</span> Produtos Cadastrados</li>
+                        <li> <span class="azul">57</span> Unidades em Estoque</li>
+                    </ul>
+                </div>
+
+                <div class="transacoes">
+                    <h3>Útimas 5 Transações</h3>
+                    <ul>
+                        <li> <small>Venda de Monitores (3 und)</small> <span class="positivo">R$ 5.699,97</span></li>
+                        <li> _________________________________________________________________</li>
+                        <li> <small>Pagamento Aluguel Escritório</small> <span class="negativo">R$ 3.500,00</span></li>
+                        <li>_________________________________________________________________</li>
+                        <li> <small>Serviços de Marketing Digital</small> <span class="negativo">R$ 1.200,00</span></li>
+                        <li>_________________________________________________________________</li>
+                        <li> <small>Venda de Teddados (10 und)</small> <span class="positivo">R$ 3.500,00</span></li>
+                    </ul>
+                </div>
+            </main>
+        </div>
+</body>
+</html>
